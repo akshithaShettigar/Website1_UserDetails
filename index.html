@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Website</title>
+        <style>
+            h1{
+                font-weight: 100;
+                color: blueviolet;
+            }
+            #btn{
+                color: blue;
+                height: 50px;
+                width: 90px;
+                font-weight: bold;
+                border-radius: 10px;
+                font-size: large;
+            }
+            #btn:hover{
+                background-color: aquamarine;
+            }
+           
+        </style>
+    </head>
+    <body>
+        <h1>Details</h1>
+        <label>Name:</label>
+        <input type="text" name="name" id="name"><br><br>
+        <label>Address:</label>
+        <textarea id="address"></textarea><br><br>
+        <label>Phone:</label>
+        <input type="text" name="number" id="num"><br><br>
+        <button onclick="showMsg()" id="btn">Click Me</button>
+        <p style="color: aqua; font-size: larger;" id="msg"></p>
+        <script >
+            function showMsg(){
+                document.getElementById("msg").innerHTML="Submitted successfully";
+
+                document.getElementById("name").value="";
+                document.getElementById("address").value="";
+                document.getElementById("num").value="";
+            }
+        </script>
+        </body>
+    </html>
+
